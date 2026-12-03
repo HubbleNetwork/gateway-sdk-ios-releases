@@ -3,6 +3,54 @@
 All notable changes to the Hubble Gateway SDK for iOS. This file ships with
 each release to [gateway-sdk-ios-releases](https://github.com/HubbleNetwork/gateway-sdk-ios-releases).
 
+## 0.8.0 — 2026-12-03
+
+### Added
+
+- `GatewayScanResult.isConnectable` (`Bool?`) and `GatewayScanResult.localName`
+  (`String?`), read from the advertisement
+  (`CBAdvertisementDataIsConnectable`, `CBAdvertisementDataLocalNameKey`).
+  `isConnectable == nil` means unknown, not "not connectable"; treat it as
+  connectable. `localName` is the advertised name, not `CBPeripheral.name`,
+  and iOS often leaves it out in the background. Both are delivered to
+  `ScanListener`s only. The existing 6-argument initializer is unchanged
+  and sets both to `nil`; a second initializer takes them.
+- `HubbleGateway.activeScanServiceUUIDs` lists the service UUIDs in the
+  scan filter: Hubble's own, then `additionalScanServiceUUIDs`. Empty before
+  `start(config:)` and after `stop()`.
+- `registerBackgroundTasks(taskIdentifiers:configProvider:)` and
+  `GatewayBackgroundTaskIdentifiers` register the SDK's three
+  `BGTaskScheduler` tasks under identifiers you choose, for example
+  `GatewayBackgroundTaskIdentifiers(prefix: "com.example.app.gateway")`.
+  List the same strings in `BGTaskSchedulerPermittedIdentifiers`. See
+  "Custom background task identifiers" in the README.
+  `validateIntegration(bundle:taskIdentifiers:)` checks a set of
+  identifiers before you register them.
+
+### Changed
+
+- The default identifier of the iOS 26 backlog-drain task is now
+  `<bundle id>.hubble.gateway.continued`. Apple requires a
+  `BGContinuedProcessingTaskRequest` identifier to start with the app's
+  bundle ID; under the old `com.hubble.gateway.continued`, iOS accepted
+  `requestBacklogDrain()` but never ran the task. Add
+  `$(PRODUCT_BUNDLE_IDENTIFIER).hubble.gateway.continued` to
+  `BGTaskSchedulerPermittedIdentifiers`. An app that lists only the old
+  identifier keeps using it, and `validateIntegration()` warns about it.
+  `registerBackgroundTasks(configProvider:)` still registers
+  `com.hubble.gateway.refresh` and `com.hubble.gateway.processing`.
+- A beacon that rotates its Bluetooth address no longer creates a second
+  stored sighting for the same payload. Sightings are now merged on service
+  UUID and payload, without the peripheral, so fewer rows are stored and
+  uploaded. `ScanListener` delivery is unchanged: listeners still get every
+  advertisement.
+- The periodic heartbeat now includes a power report, so battery use in
+  the background can be diagnosed: the time the device spent moving and
+  the continuous location stream ran, the number of upload cycles and
+  high-accuracy location fixes since the last heartbeat, and the thermal
+  state, Low Power Mode, battery state and app state. No location or
+  sighting data is added.
+
 ## 0.7.1 — 2026-11-16
 
 ### Added
@@ -67,6 +115,13 @@ each release to [gateway-sdk-ios-releases](https://github.com/HubbleNetwork/gate
 - A heartbeat response carrying server commands could cause the server
   configuration in the same response to be discarded. Configuration and
   commands are now read independently.
+- The gateway's Bluetooth state (`bleAdapterState` in registration and
+  heartbeat) was based on the Bluetooth permission, not on whether
+  Bluetooth was on. A phone with access granted but Bluetooth switched off
+  reported `on`, and a phone not yet asked for access reported `off`. It
+  now follows the radio state: `on`, `off` or `unsupported`, `unauthorized`
+  when access is denied, and `unknown` until the SDK's scanner has started.
+  Reading it never shows the Bluetooth permission prompt.
 
 ## 0.7.0 — 2026-10-30
 

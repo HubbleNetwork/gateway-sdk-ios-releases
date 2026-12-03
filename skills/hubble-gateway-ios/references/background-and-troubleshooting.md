@@ -5,7 +5,7 @@
 Two execution layers:
 
 1. **In-process timers** — deterministic while the process is alive. Foreground/moving uploads ~every 60 s; background/stationary ~every 15 min. Active-scanning mode pins the fast cadence (60 s uploads, 30 s dedup, high-precision GPS) until `stopActiveScanning()`.
-2. **OS-governed BGTasks** — when the process is suspended/dead. `com.hubble.gateway.refresh` (`BGAppRefreshTask`, ~5 min jittered), `com.hubble.gateway.processing` (`BGProcessingTask`, ~60 min jittered, prefers idle/charging, requires network), and on iOS 26+ `com.hubble.gateway.continued` (user-initiated backlog drain via `requestBacklogDrain(title:subtitle:)`). `earliestBeginDate` is a *hint* — iOS decides actual timing based on app usage patterns; on a dev device that's rarely used, BGTasks may fire seldom or never. This is expected, not a bug.
+2. **OS-governed BGTasks** — when the process is suspended/dead. `com.hubble.gateway.refresh` (`BGAppRefreshTask`, ~5 min jittered), `com.hubble.gateway.processing` (`BGProcessingTask`, ~60 min jittered, prefers idle/charging, requires network), and on iOS 26+ `<bundle id>.hubble.gateway.continued` (user-initiated backlog drain via `requestBacklogDrain(title:subtitle:)`). These are the default identifiers; a host can register its own via `registerBackgroundTasks(taskIdentifiers:configProvider:)`. `earliestBeginDate` is a *hint* — iOS decides actual timing based on app usage patterns; on a dev device that's rarely used, BGTasks may fire seldom or never. This is expected, not a bug.
 
 Survival paths after process death: BLE state restoration relaunches the app on a matching advertisement; BGTask fires relaunch it periodically. Both rely on the `configProvider` passed to `registerBackgroundTasks` — without it the SDK relaunches into a not-started state and does nothing.
 
@@ -15,7 +15,7 @@ Self-healing: on every foregrounding and every BGTask fire the SDK re-checks per
 
 ## Data volume & retention
 
-- Dedup windows: 30 s moving / 5 min stationary, keyed on `(peripheral, serviceUUID, serviceData)`.
+- Dedup windows: 30 s moving / 5 min stationary, keyed on `(serviceUUID, serviceData)`. A beacon that rotates its address keeps one stored row per payload.
 - Batching: 1,000 packets by default (never more than 5,000) / 200 locations / 200 logs per request. Each upload cycle sends the packet backlog newest first, in as many requests as it needs, so a backlog does not delay the freshest sightings.
 - Retry: per-row exponential backoff 30 s → 30 min cap. A failed packet or location upload also backs off the whole cycle, with an exponential delay capped at 6 h; a server `Retry-After` (clamped to 6 h) acts as the floor on that delay and is honored from any request. A failing heartbeat or log upload never gates packet uploads.
 - Retention: uploaded rows pruned after 7 days, un-uploaded after 14 days.

@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
-// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name HubbleGatewaySDK -package-name tmp_1jyxkxxgkt
+// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name HubbleGatewaySDK -package-name tmp_c08tn0nrv4
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
 import BackgroundTasks
 import Compression
@@ -22,6 +22,17 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 import os
+public struct GatewayBackgroundTaskIdentifiers : Swift.Sendable, Swift.Equatable {
+  public let refresh: Swift.String
+  public let processing: Swift.String
+  public let continued: Swift.String
+  public init(refresh: Swift.String, processing: Swift.String, continued: Swift.String)
+  public init(prefix: Swift.String)
+  public static var `default`: HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers {
+    get
+  }
+  public static func == (a: HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers, b: HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers) -> Swift.Bool
+}
 public enum GatewayError : Swift.Error, Swift.Sendable, Swift.CustomStringConvertible {
   case notStarted
   case alreadyStarted
@@ -187,6 +198,9 @@ public enum GroupChangeResult : Swift.Sendable, Swift.Equatable {
   @_Concurrency.MainActor final public var isScanning: Swift.Bool {
     get
   }
+  @_Concurrency.MainActor final public var activeScanServiceUUIDs: [CoreBluetooth.CBUUID] {
+    get
+  }
   @_Concurrency.MainActor final public var isFullyOperational: Swift.Bool {
     get
   }
@@ -222,6 +236,7 @@ public enum GroupChangeResult : Swift.Sendable, Swift.Equatable {
   }
   @_Concurrency.MainActor final public func registerIfNeeded() async throws
   @_Concurrency.MainActor public static func registerBackgroundTasks(configProvider: (@_Concurrency.MainActor @Sendable () -> HubbleGatewaySDK.HubbleGatewayConfig?)? = nil)
+  @_Concurrency.MainActor public static func registerBackgroundTasks(taskIdentifiers: HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers, configProvider: (@_Concurrency.MainActor @Sendable () -> HubbleGatewaySDK.HubbleGatewayConfig?)? = nil)
   nonisolated public static func setLogSink(_ sink: (any HubbleGatewaySDK.GatewayLogSink)?, minLevel: HubbleGatewaySDK.GatewayLogEntry.Level = .info)
   @_Concurrency.MainActor final public func start(config: HubbleGatewaySDK.HubbleGatewayConfig) throws
   @discardableResult
@@ -298,6 +313,7 @@ public struct IntegrationIssue : Swift.Sendable, Swift.CustomStringConvertible {
 }
 extension HubbleGatewaySDK.HubbleGateway {
   nonisolated public static func validateIntegration(bundle: Foundation.Bundle = .main) -> HubbleGatewaySDK.IntegrationCheckResult
+  nonisolated public static func validateIntegration(bundle: Foundation.Bundle = .main, taskIdentifiers: HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers) -> HubbleGatewaySDK.IntegrationCheckResult
 }
 public struct GatewayScanResult : Swift.Sendable, Swift.Equatable {
   public let peripheralIdentifier: Foundation.UUID
@@ -306,7 +322,10 @@ public struct GatewayScanResult : Swift.Sendable, Swift.Equatable {
   public let rssi: Swift.Int
   public let timestamp: Foundation.Date
   public let location: HubbleGatewaySDK.LocationFix?
+  public let isConnectable: Swift.Bool?
+  public let localName: Swift.String?
   public init(peripheralIdentifier: Foundation.UUID, serviceUUID: CoreBluetooth.CBUUID, serviceData: Foundation.Data, rssi: Swift.Int, timestamp: Foundation.Date, location: HubbleGatewaySDK.LocationFix?)
+  public init(peripheralIdentifier: Foundation.UUID, serviceUUID: CoreBluetooth.CBUUID, serviceData: Foundation.Data, rssi: Swift.Int, timestamp: Foundation.Date, location: HubbleGatewaySDK.LocationFix?, isConnectable: Swift.Bool?, localName: Swift.String?)
   public static func == (a: HubbleGatewaySDK.GatewayScanResult, b: HubbleGatewaySDK.GatewayScanResult) -> Swift.Bool
 }
 public struct LocationFix : Swift.Sendable, Swift.Equatable, Swift.Codable {

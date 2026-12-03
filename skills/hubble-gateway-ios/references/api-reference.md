@@ -1,6 +1,6 @@
 # HubbleGatewaySDK — Public API Reference
 
-SDK version 0.7.1. Everything below is the complete public surface — if a symbol isn't here, it doesn't exist; don't invent methods. All types live in `import HubbleGatewaySDK`. The main class and `GatewayPermissions` are `@MainActor`-isolated.
+SDK version 0.8.0. Everything below is the complete public surface — if a symbol isn't here, it doesn't exist; don't invent methods. All types live in `import HubbleGatewaySDK`. The main class and `GatewayPermissions` are `@MainActor`-isolated.
 
 ## HubbleGateway (main entry point)
 
@@ -12,6 +12,7 @@ SDK version 0.7.1. Everything below is the complete public surface — if a symb
 |---|---|---|
 | `initializationState` | `InitializationState` | `.notStarted / .initializing / .ready / .failed` |
 | `isScanning` | `Bool` | BLE scan currently active |
+| `activeScanServiceUUIDs` | `[CBUUID]` | service UUIDs in the scan filter — Hubble's own, then `additionalScanServiceUUIDs`; on iOS always the full configured list (parity with Android, where filter slots can drop host UUIDs); `[]` before `start` and after `stop`; says nothing about whether a scan runs (see `isScanning`); listed = scanned for, not a promise that every matching advertisement is delivered (normal delivery rules apply) |
 | `operatingMode` | `GatewayOperatingMode` | `.full` / `.foregroundOnly` / `.notOperational` — one value, mutually exclusive; see below |
 | `isFullyOperational` | `Bool` | shorthand for `operatingMode == .full`: ready + collection enabled + BT authorized & powered on + location `.authorizedAlways` |
 | `isDataCollectionEnabled` | `Bool` | persistent user opt-out flag |
@@ -30,6 +31,9 @@ SDK version 0.7.1. Everything below is the complete public surface — if a symb
 ```swift
 // Call before app launch finishes. configProvider enables auto-restart after process death.
 static func registerBackgroundTasks(configProvider: (@Sendable @MainActor () -> HubbleGatewayConfig?)? = nil)
+// Same, but registers the BGTasks under the host's own identifiers — see GatewayBackgroundTaskIdentifiers below.
+static func registerBackgroundTasks(taskIdentifiers: GatewayBackgroundTaskIdentifiers,
+                                    configProvider: (@Sendable @MainActor () -> HubbleGatewayConfig?)? = nil)
 
 func start(config: HubbleGatewayConfig) throws   // GatewayError.alreadyStarted if already started
 @discardableResult func startScanning() -> ScanStartResult
@@ -49,12 +53,16 @@ func requestBacklogDrain(title: String, subtitle: String) throws  // user-initia
 
 // Preflight config check — nonisolated static, safe anywhere
 static func validateIntegration(bundle: Bundle = .main) -> IntegrationCheckResult
+// Same check against explicit identifiers, e.g. before registering them
+static func validateIntegration(bundle: Bundle = .main, taskIdentifiers: GatewayBackgroundTaskIdentifiers) -> IntegrationCheckResult
 
 // Redirect SDK logs to a host-owned destination. nonisolated static —
 // install in App.init() BEFORE registerBackgroundTasks to also capture
 // startup/background-relaunch logs. Sink retained STRONGLY; nil removes.
 static func setLogSink(_ sink: GatewayLogSink?, minLevel: GatewayLogEntry.Level = .info)
 ```
+
+**`GatewayBackgroundTaskIdentifiers`** — the three `BGTaskScheduler` identifiers (`refresh`, `processing`, `continued`). `.default` is `com.hubble.gateway.refresh`, `com.hubble.gateway.processing` and `<bundle id>.hubble.gateway.continued` (or the older `com.hubble.gateway.continued` if that is the only one the app's Info.plist lists). All three can be replaced — none has to contain `hubble`. Custom: `GatewayBackgroundTaskIdentifiers(prefix: "com.example.app.gateway")` → `<prefix>.refresh` / `.processing` / `.continued`, or `init(refresh:processing:continued:)` when the names do not share a prefix (e.g. an SDK embedding the gateway: `refresh`/`processing` any fixed names such as `com.example.sdk.gateway.refresh`, `continued` built from the host app's bundle ID — `"\(Bundle.main.bundleIdentifier ?? "").sdk.gateway.continued"`, listed in Info.plist as `$(PRODUCT_BUNDLE_IDENTIFIER).sdk.gateway.continued`). Rules: must match `BGTaskSchedulerPermittedIdentifiers` exactly; same constant value on every launch; three different non-empty strings (otherwise the SDK logs an error and uses the defaults); `continued` should start with the app's bundle identifier (Apple documents that prefix as required for `BGContinuedProcessingTask`); remove the replaced identifiers from Info.plist. Only the first `registerBackgroundTasks` call in a process counts. `validateIntegration()` checks against whatever was registered.
 
 **`GatewayOperatingMode`** — `.full` when everything is granted including background location; `.foregroundOnly` when location is `.authorizedWhenInUse`, which is a **supported mode, not a broken one**: scanning, location pairing and upload all work exactly as in `.full` while the app is foregrounded, and stop when it is backgrounded; `.notOperational` when the SDK is not started, data collection is off, Bluetooth is unauthorized or powered off, or location was never granted. Read it live (it reflects Settings changes made while backgrounded) and `switch` on it rather than pairing booleans. It says which mode you are in, not what is missing — for that use `GatewayPermissions.currentStatus()`, a `ScanStartResult`'s `missingPermissions`, or `validateIntegration()`.
 
@@ -238,6 +246,12 @@ public struct GatewayScanResult: Sendable, Equatable {
     let rssi: Int
     let timestamp: Date
     let location: LocationFix?
+    let isConnectable: Bool?         // CBAdvertisementDataIsConnectable; nil = unknown → treat as connectable
+    let localName: String?           // advertised local name (not CBPeripheral.name); often missing in background
+
+    // Both initializers are public; the 6-argument one sets isConnectable/localName to nil.
+    init(peripheralIdentifier:serviceUUID:serviceData:rssi:timestamp:location:)
+    init(peripheralIdentifier:serviceUUID:serviceData:rssi:timestamp:location:isConnectable:localName:)
 }
 
 public struct LocationFix: Sendable, Equatable, Codable {
@@ -273,4 +287,4 @@ public enum Severity { case error, warning }
 
 ## Auth model
 
-Only auth input is `sdkKey`, sent once as `X-Sdk-Key` at registration; the server returns short-lived device + refresh tokens stored in Keychain (service `com.hubble.gateway`). Token refresh is automatic and serialized. There is no delegated-auth or OAuth option in 0.7.1.
+Only auth input is `sdkKey`, sent once as `X-Sdk-Key` at registration; the server returns short-lived device + refresh tokens stored in Keychain (service `com.hubble.gateway`). Token refresh is automatic and serialized. There is no delegated-auth or OAuth option in 0.8.0.

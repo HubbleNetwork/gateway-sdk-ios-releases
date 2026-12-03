@@ -258,6 +258,20 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "HubbleGatewaySDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HubbleGatewaySDK"
+      },
+      {
+        "kind": "Import",
         "name": "Security",
         "printedName": "Security",
         "declKind": "Import",
@@ -404,6 +418,343 @@
         "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "HubbleGatewaySDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HubbleGatewaySDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "GatewayBackgroundTaskIdentifiers",
+        "printedName": "GatewayBackgroundTaskIdentifiers",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "refresh",
+            "printedName": "refresh",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7refreshSSvp",
+            "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7refreshSSvp",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7refreshSSvg",
+                "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7refreshSSvg",
+                "moduleName": "HubbleGatewaySDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "processing",
+            "printedName": "processing",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV10processingSSvp",
+            "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV10processingSSvp",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV10processingSSvg",
+                "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV10processingSSvg",
+                "moduleName": "HubbleGatewaySDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "continued",
+            "printedName": "continued",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV9continuedSSvp",
+            "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV9continuedSSvp",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV9continuedSSvg",
+                "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV9continuedSSvg",
+                "moduleName": "HubbleGatewaySDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(refresh:processing:continued:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayBackgroundTaskIdentifiers",
+                "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7refresh10processing9continuedACSS_S2Stcfc",
+            "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7refresh10processing9continuedACSS_S2Stcfc",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(prefix:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayBackgroundTaskIdentifiers",
+                "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV6prefixACSS_tcfc",
+            "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV6prefixACSS_tcfc",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "default",
+            "printedName": "default",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayBackgroundTaskIdentifiers",
+                "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7defaultACvpZ",
+            "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7defaultACvpZ",
+            "moduleName": "HubbleGatewaySDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GatewayBackgroundTaskIdentifiers",
+                    "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                    "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7defaultACvgZ",
+                "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV7defaultACvgZ",
+                "moduleName": "HubbleGatewaySDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayBackgroundTaskIdentifiers",
+                "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayBackgroundTaskIdentifiers",
+                "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV2eeoiySbAC_ACtFZ",
+            "moduleName": "HubbleGatewaySDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV",
+        "mangledName": "$s16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV",
+        "moduleName": "HubbleGatewaySDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
       },
       {
         "kind": "Import",
@@ -5674,6 +6025,68 @@
           },
           {
             "kind": "Var",
+            "name": "activeScanServiceUUIDs",
+            "printedName": "activeScanServiceUUIDs",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[CoreBluetooth.CBUUID]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CBUUID",
+                    "printedName": "CoreBluetooth.CBUUID",
+                    "usr": "c:objc(cs)CBUUID"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16HubbleGatewaySDK0aB0C22activeScanServiceUUIDsSaySo6CBUUIDCGvp",
+            "mangledName": "$s16HubbleGatewaySDK0aB0C22activeScanServiceUUIDsSaySo6CBUUIDCGvp",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CoreBluetooth.CBUUID]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CBUUID",
+                        "printedName": "CoreBluetooth.CBUUID",
+                        "usr": "c:objc(cs)CBUUID"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16HubbleGatewaySDK0aB0C22activeScanServiceUUIDsSaySo6CBUUIDCGvg",
+                "mangledName": "$s16HubbleGatewaySDK0aB0C22activeScanServiceUUIDsSaySo6CBUUIDCGvg",
+                "moduleName": "HubbleGatewaySDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "isFullyOperational",
             "printedName": "isFullyOperational",
             "children": [
@@ -6327,6 +6740,71 @@
           },
           {
             "kind": "Function",
+            "name": "registerBackgroundTasks",
+            "printedName": "registerBackgroundTasks(taskIdentifiers:configProvider:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayBackgroundTaskIdentifiers",
+                "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> HubbleGatewaySDK.HubbleGatewayConfig?)?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> HubbleGatewaySDK.HubbleGatewayConfig?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "HubbleGatewaySDK.HubbleGatewayConfig?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "HubbleGatewayConfig",
+                            "printedName": "HubbleGatewaySDK.HubbleGatewayConfig",
+                            "usr": "s:16HubbleGatewaySDK0aB6ConfigV"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16HubbleGatewaySDK0aB0C23registerBackgroundTasks15taskIdentifiers14configProvideryAA0be4TaskH0V_AA0aB6ConfigVSgyYbScMYccSgtFZ",
+            "mangledName": "$s16HubbleGatewaySDK0aB0C23registerBackgroundTasks15taskIdentifiers14configProvideryAA0be4TaskH0V_AA0aB6ConfigVSgyYbScMYccSgtFZ",
+            "moduleName": "HubbleGatewaySDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setLogSink",
             "printedName": "setLogSink(_:minLevel:)",
             "children": [
@@ -6787,6 +7265,45 @@
             "declKind": "Func",
             "usr": "s:16HubbleGatewaySDK0aB0C19validateIntegration6bundleAA0E11CheckResultVSo8NSBundleC_tFZ",
             "mangledName": "$s16HubbleGatewaySDK0aB0C19validateIntegration6bundleAA0E11CheckResultVSo8NSBundleC_tFZ",
+            "moduleName": "HubbleGatewaySDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "Nonisolated",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "validateIntegration",
+            "printedName": "validateIntegration(bundle:taskIdentifiers:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IntegrationCheckResult",
+                "printedName": "HubbleGatewaySDK.IntegrationCheckResult",
+                "usr": "s:16HubbleGatewaySDK22IntegrationCheckResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bundle",
+                "printedName": "Foundation.Bundle",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)NSBundle"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayBackgroundTaskIdentifiers",
+                "printedName": "HubbleGatewaySDK.GatewayBackgroundTaskIdentifiers",
+                "usr": "s:16HubbleGatewaySDK0B25BackgroundTaskIdentifiersV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16HubbleGatewaySDK0aB0C19validateIntegration6bundle15taskIdentifiersAA0E11CheckResultVSo8NSBundleC_AA0b14BackgroundTaskH0VtFZ",
+            "mangledName": "$s16HubbleGatewaySDK0aB0C19validateIntegration6bundle15taskIdentifiersAA0E11CheckResultVSo8NSBundleC_AA0b14BackgroundTaskH0VtFZ",
             "moduleName": "HubbleGatewaySDK",
             "static": true,
             "declAttributes": [
@@ -8766,6 +9283,128 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "isConnectable",
+            "printedName": "isConnectable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16HubbleGatewaySDK0B10ScanResultV13isConnectableSbSgvp",
+            "mangledName": "$s16HubbleGatewaySDK0B10ScanResultV13isConnectableSbSgvp",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16HubbleGatewaySDK0B10ScanResultV13isConnectableSbSgvg",
+                "mangledName": "$s16HubbleGatewaySDK0B10ScanResultV13isConnectableSbSgvg",
+                "moduleName": "HubbleGatewaySDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "localName",
+            "printedName": "localName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16HubbleGatewaySDK0B10ScanResultV9localNameSSSgvp",
+            "mangledName": "$s16HubbleGatewaySDK0B10ScanResultV9localNameSSSgvp",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16HubbleGatewaySDK0B10ScanResultV9localNameSSSgvg",
+                "mangledName": "$s16HubbleGatewaySDK0B10ScanResultV9localNameSSSgvg",
+                "moduleName": "HubbleGatewaySDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(peripheralIdentifier:serviceUUID:serviceData:rssi:timestamp:location:)",
@@ -8824,6 +9463,100 @@
             "declKind": "Constructor",
             "usr": "s:16HubbleGatewaySDK0B10ScanResultV20peripheralIdentifier11serviceUUID0H4Data4rssi9timestamp8locationAC10Foundation0I0V_So6CBUUIDCAJ0J0VSiAJ4DateVAA11LocationFixVSgtcfc",
             "mangledName": "$s16HubbleGatewaySDK0B10ScanResultV20peripheralIdentifier11serviceUUID0H4Data4rssi9timestamp8locationAC10Foundation0I0V_So6CBUUIDCAJ0J0VSiAJ4DateVAA11LocationFixVSgtcfc",
+            "moduleName": "HubbleGatewaySDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(peripheralIdentifier:serviceUUID:serviceData:rssi:timestamp:location:isConnectable:localName:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GatewayScanResult",
+                "printedName": "HubbleGatewaySDK.GatewayScanResult",
+                "usr": "s:16HubbleGatewaySDK0B10ScanResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UUID",
+                "printedName": "Foundation.UUID",
+                "usr": "s:10Foundation4UUIDV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBUUID",
+                "printedName": "CoreBluetooth.CBUUID",
+                "usr": "c:objc(cs)CBUUID"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "HubbleGatewaySDK.LocationFix?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationFix",
+                    "printedName": "HubbleGatewaySDK.LocationFix",
+                    "usr": "s:16HubbleGatewaySDK11LocationFixV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16HubbleGatewaySDK0B10ScanResultV20peripheralIdentifier11serviceUUID0H4Data4rssi9timestamp8location13isConnectable9localNameAC10Foundation0I0V_So6CBUUIDCAL0J0VSiAL4DateVAA11LocationFixVSgSbSgSSSgtcfc",
+            "mangledName": "$s16HubbleGatewaySDK0B10ScanResultV20peripheralIdentifier11serviceUUID0H4Data4rssi9timestamp8location13isConnectable9localNameAC10Foundation0I0V_So6CBUUIDCAL0J0VSiAL4DateVAA11LocationFixVSgSbSgSSSgtcfc",
             "moduleName": "HubbleGatewaySDK",
             "declAttributes": [
               "AccessControl"
@@ -11712,1659 +12445,1694 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "StringLiteral",
       "offset": 307,
       "length": 35,
       "value": "\"HubbleGatewaySDK_HubbleGatewaySDK\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "Array",
       "offset": 989,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "StringLiteral",
       "offset": 1516,
       "length": 9,
       "value": "\".bundle\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/build\/dd_iOS_Simulator\/Build\/Intermediates.noindex\/HubbleGatewaySDK.build\/Release-iphonesimulator\/HubbleGatewaySDK.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "StringLiteral",
       "offset": 1668,
       "length": 63,
       "value": "\"unable to find bundle named HubbleGatewaySDK_HubbleGatewaySDK\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "IntegerLiteral",
       "offset": 855,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "IntegerLiteral",
       "offset": 891,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "StringLiteral",
-      "offset": 2290,
+      "offset": 3277,
       "length": 24,
       "value": "\"com.hubble.gateway.ble\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "Array",
-      "offset": 2506,
+      "offset": 3493,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "Array",
-      "offset": 2758,
+      "offset": 3745,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "BooleanLiteral",
-      "offset": 2903,
+      "offset": 3890,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "BooleanLiteral",
-      "offset": 3189,
+      "offset": 4176,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "BooleanLiteral",
-      "offset": 3347,
+      "offset": 4334,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "Array",
-      "offset": 3582,
+      "offset": 4569,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "Array",
-      "offset": 3611,
+      "offset": 4598,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "Array",
-      "offset": 3879,
+      "offset": 4866,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "BooleanLiteral",
-      "offset": 6710,
+      "offset": 7697,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "IntegerLiteral",
-      "offset": 13131,
+      "offset": 14118,
       "length": 3,
       "value": "-60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "Array",
-      "offset": 15814,
+      "offset": 16929,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "BooleanLiteral",
-      "offset": 15969,
+      "offset": 17084,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/BLE\/BleScanner.swift",
       "kind": "BooleanLiteral",
-      "offset": 16543,
+      "offset": 17658,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/BackgroundCoordinator.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/BackgroundCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 1208,
+      "offset": 1510,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "BooleanLiteral",
       "offset": 571,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "IntegerLiteral",
       "offset": 1498,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "Array",
       "offset": 2275,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "BooleanLiteral",
       "offset": 2404,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "BooleanLiteral",
       "offset": 2746,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "IntegerLiteral",
       "offset": 2983,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "IntegerLiteral",
       "offset": 3036,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "Array",
       "offset": 3085,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "Dictionary",
       "offset": 4847,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "BooleanLiteral",
       "offset": 5087,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "BooleanLiteral",
-      "offset": 17296,
+      "offset": 17344,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "BooleanLiteral",
-      "offset": 23943,
+      "offset": 23991,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Background\/UploadCycleRunner.swift",
       "kind": "IntegerLiteral",
-      "offset": 42762,
+      "offset": 42810,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 4865,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 5280,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 6026,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 6290,
       "length": 2,
       "value": "50"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 6999,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 7004,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 7555,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 7560,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "BooleanLiteral",
       "offset": 7748,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
       "offset": 8368,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "BooleanLiteral",
       "offset": 8625,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "BooleanLiteral",
-      "offset": 9630,
+      "offset": 9720,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "BooleanLiteral",
-      "offset": 9815,
+      "offset": 9905,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
-      "offset": 10528,
+      "offset": 10618,
       "length": 2,
       "value": "50"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "StringLiteral",
-      "offset": 10581,
+      "offset": 10671,
       "length": 29,
       "value": "\"com.hubble.gateway.location\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "StringLiteral",
-      "offset": 11197,
+      "offset": 11287,
       "length": 19,
       "value": "\"UIBackgroundModes\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "Array",
-      "offset": 11234,
+      "offset": 11324,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "StringLiteral",
-      "offset": 11267,
+      "offset": 11357,
       "length": 10,
       "value": "\"location\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "IntegerLiteral",
-      "offset": 12356,
+      "offset": 12446,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Location\/LocationSource.swift",
       "kind": "BooleanLiteral",
-      "offset": 21551,
+      "offset": 21641,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 113,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 136,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 158,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Models\/UploadStatus.swift",
       "kind": "IntegerLiteral",
       "offset": 178,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "BooleanLiteral",
       "offset": 2019,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "BooleanLiteral",
       "offset": 2311,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "IntegerLiteral",
       "offset": 3759,
       "length": 3,
       "value": "120"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "IntegerLiteral",
       "offset": 4702,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "IntegerLiteral",
       "offset": 4707,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "BooleanLiteral",
       "offset": 5010,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "IntegerLiteral",
       "offset": 5402,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Motion\/MotionMonitor.swift",
       "kind": "BooleanLiteral",
-      "offset": 5841,
+      "offset": 6004,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/AuthClient.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/AuthClient.swift",
       "kind": "IntegerLiteral",
       "offset": 1191,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/AuthClient.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/AuthClient.swift",
       "kind": "BooleanLiteral",
       "offset": 15924,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/AuthClient.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/AuthClient.swift",
       "kind": "BooleanLiteral",
       "offset": 16561,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GatewayApiClient.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GatewayApiClient.swift",
       "kind": "BooleanLiteral",
       "offset": 2853,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GatewayApiClient.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GatewayApiClient.swift",
       "kind": "BooleanLiteral",
       "offset": 2896,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GatewayApiClient.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GatewayApiClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 25101,
+      "offset": 25220,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "StringLiteral",
       "offset": 1415,
       "length": 16,
       "value": "\"legacy-unknown\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "IntegerLiteral",
       "offset": 1571,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "IntegerLiteral",
       "offset": 1576,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "StringLiteral",
       "offset": 1622,
       "length": 34,
       "value": "\"com.hubble.gateway.fallbackSince\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "StringLiteral",
       "offset": 1701,
       "length": 40,
       "value": "\"com.hubble.gateway.fallbackPrimaryHash\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "BooleanLiteral",
       "offset": 2711,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "IntegerLiteral",
       "offset": 2875,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "Dictionary",
       "offset": 3143,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/GroupIdentity.swift",
       "kind": "StringLiteral",
       "offset": 3198,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
       "kind": "IntegerLiteral",
       "offset": 1044,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
       "kind": "IntegerLiteral",
       "offset": 1048,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
       "kind": "IntegerLiteral",
       "offset": 1053,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
       "kind": "IntegerLiteral",
       "offset": 1058,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/PreviousRegistration.swift",
       "kind": "StringLiteral",
       "offset": 1089,
       "length": 11,
       "value": "\"previous_\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/TokenManager.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/TokenManager.swift",
       "kind": "IntegerLiteral",
       "offset": 1532,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/TokenManager.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Networking\/TokenManager.swift",
       "kind": "StringLiteral",
       "offset": 1811,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/CrashBreadcrumbHandler.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/CrashBreadcrumbHandler.swift",
       "kind": "Dictionary",
       "offset": 1660,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/CrashBreadcrumbHandler.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/CrashBreadcrumbHandler.swift",
       "kind": "BooleanLiteral",
       "offset": 1701,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/LogBuffer.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/LogBuffer.swift",
       "kind": "StringLiteral",
       "offset": 856,
       "length": 6,
       "value": "\"warn\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/LogBuffer.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/LogBuffer.swift",
       "kind": "Array",
       "offset": 937,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 2691,
       "length": 7,
       "value": "\"GSDK:\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7225,
       "length": 20,
       "value": "\"com.hubble.gateway\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7257,
       "length": 5,
       "value": "\"ble\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7308,
       "length": 20,
       "value": "\"com.hubble.gateway\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7340,
       "length": 10,
       "value": "\"location\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7394,
       "length": 20,
       "value": "\"com.hubble.gateway\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7426,
       "length": 8,
       "value": "\"upload\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7479,
       "length": 20,
       "value": "\"com.hubble.gateway\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7511,
       "length": 9,
       "value": "\"storage\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7567,
       "length": 20,
       "value": "\"com.hubble.gateway\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 7599,
       "length": 11,
       "value": "\"lifecycle\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/KeychainStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/PowerStats.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1663,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/PowerStats.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1754,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/PowerStats.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1826,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Observability\/PowerStats.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1863,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/KeychainStore.swift",
       "kind": "BooleanLiteral",
       "offset": 2774,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/KeychainStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/KeychainStore.swift",
       "kind": "Dictionary",
       "offset": 2823,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "IntegerLiteral",
       "offset": 79,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "StringLiteral",
       "offset": 420,
       "length": 23,
       "value": "\"com.hubble.gateway.db\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "IntegerLiteral",
       "offset": 1430,
       "length": 13,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "IntegerLiteral",
       "offset": 1445,
       "length": 14,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "IntegerLiteral",
       "offset": 1461,
       "length": 14,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "IntegerLiteral",
-      "offset": 38076,
+      "offset": 38451,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "StringLiteral",
-      "offset": 49708,
+      "offset": 50083,
       "length": 7,
       "value": "\"crash\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/PacketDatabase.swift",
       "kind": "IntegerLiteral",
-      "offset": 50970,
+      "offset": 51345,
       "length": 4,
       "value": "4096"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/ScanResultStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Persistence\/ScanResultStore.swift",
       "kind": "StringLiteral",
       "offset": 5477,
       "length": 18,
       "value": "\"0123456789abcdef\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "Array",
       "offset": 2792,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "StringLiteral",
       "offset": 8894,
       "length": 6,
       "value": "\"FCA6\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 8949,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 8992,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 8997,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9032,
       "length": 4,
       "value": "1000"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9077,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9081,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9086,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9091,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9142,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9147,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9204,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9252,
       "length": 2,
       "value": "50"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9305,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9351,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9409,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9414,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9471,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9521,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9571,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9621,
       "length": 2,
       "value": "50"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9667,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9717,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9721,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9767,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/AdvancedTuning.swift",
       "kind": "IntegerLiteral",
       "offset": 9772,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 69,
+      "offset": 295,
       "length": 28,
       "value": "\"com.hubble.gateway.refresh\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 134,
+      "offset": 360,
       "length": 31,
       "value": "\"com.hubble.gateway.processing\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 348,
+      "offset": 656,
       "length": 30,
       "value": "\"com.hubble.gateway.continued\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 422,
+      "offset": 730,
       "length": 28,
       "value": "\"com.hubble.gateway.central\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 485,
+      "offset": 793,
       "length": 20,
       "value": "\"com.hubble.gateway\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 546,
+      "offset": 854,
       "length": 14,
       "value": "\"device_token\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 602,
+      "offset": 910,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 656,
+      "offset": 964,
       "length": 12,
       "value": "\"gateway_id\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 707,
+      "offset": 1015,
       "length": 25,
       "value": "\"device_token_expires_at\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 912,
+      "offset": 1220,
       "length": 12,
       "value": "\"group_hash\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1034,
+      "offset": 1342,
       "length": 12,
       "value": "\"created_at\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1237,
+      "offset": 1545,
       "length": 20,
       "value": "\"device_id_fallback\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1287,
+      "offset": 1595,
       "length": 24,
       "value": "\"gateway-packets.sqlite\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1516,
+      "offset": 1824,
       "length": 7,
-      "value": "\"0.7.1\""
+      "value": "\"0.8.0\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1552,
+      "offset": 1860,
       "length": 36,
       "value": "\"HubbleGatewaySDK-iOS\/\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1587,
+      "offset": 1895,
       "length": 1,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1910,
+      "offset": 2218,
       "length": 20,
       "value": "\"hubble-gateway-ios\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2037,
+      "offset": 2345,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2042,
+      "offset": 2350,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2173,
+      "offset": 2481,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2350,
+      "offset": 2658,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2355,
+      "offset": 2663,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2681,
+      "offset": 2989,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2685,
+      "offset": 2993,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2690,
+      "offset": 2998,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3029,
+      "offset": 3337,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3086,
+      "offset": 3394,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3090,
+      "offset": 3398,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3095,
+      "offset": 3403,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3140,
+      "offset": 3448,
       "length": 4,
       "value": "0.25"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3186,
+      "offset": 3494,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3474,
+      "offset": 3782,
       "length": 3,
       "value": "500"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3559,
+      "offset": 3867,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3683,
+      "offset": 3991,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4066,
+      "offset": 4374,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4305,
+      "offset": 4613,
       "length": 26,
       "value": "\"com.hubble.gateway.prefs\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4383,
+      "offset": 4691,
       "length": 23,
       "value": "\"dataCollectionEnabled\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4670,
+      "offset": 4978,
       "length": 23,
       "value": "\"scanningIntentEnabled\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DeviceInfo.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4641,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
       "kind": "BooleanLiteral",
       "offset": 729,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
       "kind": "BooleanLiteral",
       "offset": 752,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
       "kind": "BooleanLiteral",
       "offset": 771,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
       "kind": "BooleanLiteral",
       "offset": 829,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
       "kind": "BooleanLiteral",
       "offset": 853,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/DiscoveryPlan.swift",
       "kind": "BooleanLiteral",
       "offset": 873,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/NetworkPolicy.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/NetworkPolicy.swift",
       "kind": "StringLiteral",
       "offset": 392,
       "length": 30,
       "value": "\"com.hubble.gateway.netpolicy\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ScanServiceUUIDs.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ScanServiceUUIDs.swift",
       "kind": "IntegerLiteral",
       "offset": 3754,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ScanServiceUUIDs.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ScanServiceUUIDs.swift",
       "kind": "StringLiteral",
       "offset": 5437,
       "length": 30,
       "value": "\"-0000-1000-8000-00805F9B34FB\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
       "kind": "IntegerLiteral",
       "offset": 8698,
       "length": 6,
       "value": "60000"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
       "kind": "IntegerLiteral",
       "offset": 8707,
       "length": 9,
       "value": "3600000"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
       "kind": "IntegerLiteral",
       "offset": 8753,
       "length": 5,
       "value": "5000"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
       "kind": "IntegerLiteral",
       "offset": 8761,
       "length": 9,
       "value": "3600000"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
       "kind": "IntegerLiteral",
       "offset": 9066,
       "length": 4,
       "value": "5000"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
       "kind": "StringLiteral",
       "offset": 11248,
       "length": 6,
       "value": "\"FCA6\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Internal\/Support\/ServerConfigStore.swift",
       "kind": "IntegerLiteral",
       "offset": 11492,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 1819,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 1868,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 1912,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 1962,
       "length": 3,
       "value": "120"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 2005,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 4399,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 4852,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 5701,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "StringLiteral",
       "offset": 6538,
       "length": 50,
       "value": "\"com.hubble.gateway.locationAlwaysPromptRequested\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 8130,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 9554,
       "length": 3,
       "value": "120"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 12258,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/GatewayPermissionsRequest.swift",
       "kind": "Array",
       "offset": 12312,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGateway.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGateway.swift",
       "kind": "BooleanLiteral",
-      "offset": 8892,
+      "offset": 10916,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGateway.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGateway.swift",
       "kind": "Array",
-      "offset": 10078,
+      "offset": 12102,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGateway.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGateway.swift",
       "kind": "BooleanLiteral",
-      "offset": 10441,
+      "offset": 12465,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "Array",
       "offset": 3643,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "StringLiteral",
       "offset": 4060,
       "length": 27,
       "value": "\"https:\/\/gw-api.hubble.com\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 4300,
       "length": 2,
       "value": "50"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 4371,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 4446,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 4451,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "StringLiteral",
       "offset": 6216,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "BooleanLiteral",
       "offset": 6256,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "BooleanLiteral",
       "offset": 6295,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "StringLiteral",
       "offset": 6336,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/HubbleGatewayConfig.swift",
       "kind": "Array",
       "offset": 6693,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/IntegrationCheck.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/IntegrationCheck.swift",
       "kind": "Array",
-      "offset": 5367,
+      "offset": 8613,
       "length": 190,
       "value": "[\"NSBluetoothAlwaysUsageDescription\", \"NSLocationAlwaysAndWhenInUseUsageDescription\", \"NSLocationWhenInUseUsageDescription\", \"NSMotionUsageDescription\"]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/IntegrationCheck.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/IntegrationCheck.swift",
       "kind": "Array",
-      "offset": 5610,
+      "offset": 8856,
       "length": 94,
       "value": "[\"bluetooth-central\", \"location\", \"fetch\", \"processing\"]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
       "kind": "IntegerLiteral",
       "offset": 4369,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
       "kind": "IntegerLiteral",
       "offset": 4403,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
       "kind": "IntegerLiteral",
       "offset": 4739,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
       "kind": "IntegerLiteral",
       "offset": 4787,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
       "kind": "BooleanLiteral",
       "offset": 4869,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanListener.swift",
       "kind": "BooleanLiteral",
       "offset": 4910,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
       "kind": "BooleanLiteral",
       "offset": 2169,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
       "kind": "Array",
       "offset": 2195,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
       "kind": "BooleanLiteral",
       "offset": 2299,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
       "kind": "BooleanLiteral",
       "offset": 2635,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
       "kind": "Array",
       "offset": 2662,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
       "kind": "BooleanLiteral",
       "offset": 2773,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.1JyxkXXGkt\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
+      "filePath": "\/var\/folders\/q2\/p1t6rgxj5fj32g1dc7dmd49r0000gn\/T\/tmp.C08TN0NRV4\/Sources\/HubbleGatewaySDK\/Public\/ScanStartResult.swift",
       "kind": "Array",
       "offset": 2800,
       "length": 2,

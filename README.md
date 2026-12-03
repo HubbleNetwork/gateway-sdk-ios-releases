@@ -42,7 +42,7 @@ Group IDs (`hsk_...`) are currently issued manually. To obtain one:
 `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/HubbleNetwork/gateway-sdk-ios-releases.git", from: "0.7.1")
+.package(url: "https://github.com/HubbleNetwork/gateway-sdk-ios-releases.git", from: "0.8.0")
 ```
 
 Or in Xcode: **File ▸ Add Package Dependencies…**
@@ -123,13 +123,24 @@ rejection (Guideline 5.1.1).
 <array>
     <string>com.hubble.gateway.refresh</string>
     <string>com.hubble.gateway.processing</string>
-    <string>com.hubble.gateway.continued</string>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER).hubble.gateway.continued</string>
 </array>
 ```
 
 The third `BGTaskScheduler` identifier is only consumed on iOS 26+
 (user-initiated backlog drain — `HubbleGateway.requestBacklogDrain`).
-Safe to list on lower deployment targets.
+Safe to list on lower deployment targets. It starts with your app's
+bundle identifier because Apple documents that prefix as required for
+`BGContinuedProcessingTask` identifiers. An app that still lists the
+older `com.hubble.gateway.continued` (and not the bundle-prefixed form)
+keeps using that identifier, and `validateIntegration()` reports a
+warning that suggests the switch. Make the switch if you call
+`requestBacklogDrain`: with the older identifier iOS accepts the request
+but was observed never to run the task.
+
+These are the default identifiers. To register the tasks under your own
+names instead, see
+[Custom background task identifiers](#custom-background-task-identifiers).
 
 ### 2. Register background tasks before launch finishes
 
@@ -165,6 +176,72 @@ struct MyApp: App {
     var body: some Scene { WindowGroup { ContentView() } }
 }
 ```
+
+#### Custom background task identifiers
+
+By default the tasks are registered as `com.hubble.gateway.refresh`,
+`com.hubble.gateway.processing` and
+`<bundle id>.hubble.gateway.continued`. All three can be replaced, so
+none of them has to contain `hubble`. If the identifiers should carry
+your own name — for example because the gateway is embedded in your own
+SDK — pass them at registration and list the same strings in
+`BGTaskSchedulerPermittedIdentifiers`:
+
+```swift
+HubbleGateway.registerBackgroundTasks(
+    // Registers <prefix>.refresh, <prefix>.processing, <prefix>.continued
+    taskIdentifiers: GatewayBackgroundTaskIdentifiers(prefix: "com.example.app.gateway")
+) {
+    HubbleGatewayConfig(sdkKey: "YOUR_SDK_KEY")
+}
+```
+
+`GatewayBackgroundTaskIdentifiers(refresh:processing:continued:)` sets
+each one explicitly. Use it when the names do not share one prefix — for
+example an SDK that embeds the gateway and ships in many apps. `refresh`
+and `processing` can be any fixed names; only `continued` has to start
+with the bundle identifier of the app it runs in:
+
+```swift
+HubbleGateway.registerBackgroundTasks(
+    taskIdentifiers: GatewayBackgroundTaskIdentifiers(
+        refresh: "com.example.sdk.gateway.refresh",
+        processing: "com.example.sdk.gateway.processing",
+        continued: "\(Bundle.main.bundleIdentifier ?? "").sdk.gateway.continued"
+    )
+) {
+    HubbleGatewayConfig(sdkKey: "YOUR_SDK_KEY")
+}
+```
+
+```xml
+<key>BGTaskSchedulerPermittedIdentifiers</key>
+<array>
+    <string>com.example.sdk.gateway.refresh</string>
+    <string>com.example.sdk.gateway.processing</string>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER).sdk.gateway.continued</string>
+</array>
+```
+
+Rules for custom identifiers:
+
+- **They must match `Info.plist` exactly.** A task whose identifier is
+  not listed there never runs.
+- **Use the same value on every launch.** iOS relaunches the app in the
+  background to run these tasks, so use a constant, never a value
+  fetched at runtime.
+- **The three identifiers must be different and non-empty.** Otherwise
+  the SDK logs an error and uses the defaults.
+- **`continued` should start with your app's bundle identifier.** Apple
+  documents that prefix as required for `BGContinuedProcessingTask`.
+  `refresh` and `processing` have no such rule.
+- **Remove the identifiers you replaced from `Info.plist`.** iOS expects
+  a registered handler for every listed identifier. The SDK cancels
+  requests still pending under the default identifiers.
+
+`validateIntegration()` checks `Info.plist` against the identifiers you
+registered. To check a value before registering it, call
+`validateIntegration(taskIdentifiers:)`.
 
 `registerBackgroundTasks(configProvider:)` **must** run before launch
 completes — in `App.init()` for SwiftUI, or
@@ -309,6 +386,8 @@ final class DevicesFeed: ScanListener {
         // result.rssi:                 Int
         // result.timestamp:            Date
         // result.location:             LocationFix?  (latest cached fix, if any)
+        // result.isConnectable:        Bool?         (nil = unknown; treat as connectable)
+        // result.localName:            String?       (advertised local name, if any)
     }
     func onUploadDiagnostics(_ diagnostics: UploadDiagnostics) { … }
 }
@@ -322,6 +401,15 @@ it has **not** passed the freshness/accuracy gate that decides whether a
 location is persisted with the packet, so it can be older or coarser
 than what actually ships to the server (or present when the stored row
 got `NULL`).
+
+`result.isConnectable` and `result.localName` come from the advertisement
+itself (`CBAdvertisementDataIsConnectable`, `CBAdvertisementDataLocalNameKey`)
+and are the same for every sighting of one advertisement. `isConnectable` is
+`nil` when the advertisement does not say — treat that as connectable, not as
+"not connectable". `localName` is the name the device advertises, not the name
+iOS caches for the peripheral; iOS background delivery often leaves it out,
+so expect it mostly in the foreground. Neither is stored or uploaded: they
+exist for the listener only.
 
 > **Deduping devices? Key on `serviceData`, not `peripheralIdentifier`.**
 > iOS derives the peripheral identifier from the beacon's advertised
@@ -417,6 +505,19 @@ use: a service a tag advertises only when it needs attention from the host
 app, so the app can react without running a second scanner. Because iOS
 background scanning requires an explicit service filter, this is also the
 only way such a service can wake the app while it is suspended.
+
+`HubbleGateway.shared.activeScanServiceUUIDs` lists the service UUIDs in the
+scan filter: Hubble's own services, then your `additionalScanServiceUUIDs`.
+On iOS every configured UUID is always in it; the property exists for parity
+with the Android SDK, where a chipset with few hardware filter slots can leave
+extra UUIDs out. Check it for the UUID you depend on (`contains`) rather than
+comparing the whole list. A listed UUID is scanned for, but the delivery
+rules above still apply (one sighting of Hubble's own services per
+advertisement, payloads only with usable service data, oversized service data
+dropped), so `contains` tells you the SDK is listening, not that every
+matching advertisement reaches your listener. It is empty before
+`start(config:)` and after `stop()`, and it does not say whether a scan is
+running — `isScanning` does.
 
 ## Understanding log messages
 
